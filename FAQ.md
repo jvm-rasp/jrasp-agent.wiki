@@ -5,7 +5,7 @@ ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:2.1
 [ERROR] Please refer to /Users/pro/MyProject/jrasp-opensource-plan/jrasp-agent/jrasp-jose4j/target/surefire-reports for the individual test results.
 [ERROR] -> [Help 1]
 ```
-解决方法：由于低版本的jdk8不兼容JWT导致，换一个高版本的jdk8重新build即可
+解决方法：由于低版本的jdk8不兼容JWT导致，建议用`jdk1.8.0_301`或者更高的版本重新build即可
 
 **2. attach时出现告警**
 ```
