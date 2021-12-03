@@ -1,1 +1,0 @@
-[常见问题FAQ](https://github.com/jvm-rasp/jrasp-agent/wiki/FAQ)
