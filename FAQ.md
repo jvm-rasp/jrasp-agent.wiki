@@ -17,3 +17,10 @@ WARNING: Use --illegal-access=warn to enable warnings of further illegal reflect
 WARNING: All illegal access operations will be denied in a future release
 ```
 jdk9以上版本对于反射有告警日志，但不影响当前项目运行
+
+**3. maven 编译出错 **
+[ERROR]Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.8.0:compile
+[ERROR] 不再支持源选项 6。请使用 7 或更高版本。 
+[ERROR] 不再支持目标选项 6。请使用 7 或更高版本
+
+建议使用`3.2.5`版本构建
